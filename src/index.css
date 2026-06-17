@@ -109,3 +109,15 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.grid-noticias {
+    display: grid;
+    /* Ajusta el 300px: 
+       - Si lo bajas a 250px, cabrán más tarjetas (3 o 4 columnas).
+       - Si lo subes a 400px, habrá menos columnas (2 columnas). */
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1400px; /* Aumentamos el ancho máximo para permitir más columnas */
+    margin: 0 auto;
+}

@@ -5,14 +5,20 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import Header from './components/Header';
 import ListaNoticias from './components/ListaNoticias';
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 function App() {
 
   return (
-    <div>
+    <BrowserRouter>
       <Header />
-      <ListaNoticias />
-    </div>
+      <Routes>
+        <Route path="/inicio" element={
+          <ListaNoticias />
+        } />
+      </Routes>
+    </BrowserRouter>
+    
   )
 }
 
